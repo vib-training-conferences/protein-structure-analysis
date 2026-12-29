@@ -14,10 +14,10 @@ contact:
   family-names: Botzki
   affiliation: VIB
   orcid: 0000-0001-6691-4233
-title: ""
-version: v1.0.0
+title: "Exploring protein structures: From analysis to prediction"
+version: v1.2.0
 doi: ~
-date-released: 2025-10-10
+date-released: 2026-12-29
 keywords:
 - Protein structure
 - Protein databank
@@ -31,4 +31,4 @@ abstract: "Understanding protein structure is key to unlocking biological functi
 identifiers:
 - type: url
   value: https://github.com/vib-training-conferences/protein-structure-analysis
-  version: v2025.10
+  version: v2026.11
