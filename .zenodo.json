@@ -1,6 +1,6 @@
 {
   "title": "Exploring protein structures: from analysis to prediction",
-  "version": "v2025.09",
+  "version": "v2026.11",
   "license": "CC-BY",
   "upload_type": "lesson",
   "description": "<p>Understanding protein structure is key to unlocking biological function and interactions. This two-day course introduces the fundamental principles of protein structure analysis and prediction for researchers who are new to the field. You will learn how to explore, compare, and visualize protein structures and gain insights into modern prediction methods. The training also covers approaches for designing protein variants and studying protein-protein interactions, combining theory with extensive hands-on practice. </p>",
@@ -10,7 +10,7 @@
     "Secondary structure",
     "MutateX",
     "FoldSeek",
-    "Protein Databanl"
+    "Protein Databank"
   ],
   "access_right": "open",
   "language": "eng",
